@@ -1,6 +1,6 @@
 ## Various Papers, Project Index, main highlights.
 
-- [Pulse Width Modulation for PCA9685](../I2C-SPI/PWM.md)
+- [Pulse Width Modulation for PCA9685](../raspberry-io-pi4j/I2C-SPI/PWM.md)
 - [ADC Benchmark](../ADC-benchmark/README.md)
 - [Other JVM Languages](../OtherJVMLanguages/README.md)
 - [Monitor a Battery](../Monitor-Battery/README.md)
@@ -36,4 +36,3 @@ Does not work all the times, but at least some times. You may face some CORS Pol
 - <https://pages.github.com/> could be a much better option.
 
 ---
-

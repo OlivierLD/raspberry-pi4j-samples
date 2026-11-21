@@ -311,7 +311,7 @@ public class SunFlower implements RESTRequestManager {
 
 	/*
 	For servo calibration, see http://hocus-blogus.blogspot.com/2018/07/raspberry-pi-pwm-servos-and-pca9685.html and
-	https://github.com/OlivierLD/raspberry-coffee/blob/master/I2C.SPI/PWM.md
+	https://github.com/OlivierLD/raspberry-coffee/blob/master/raspberry-io-pi4j/I2C-SPI/PWM.md
 
 	For the values below:
 	- 122 corresponds to a 0.5 us pulse
